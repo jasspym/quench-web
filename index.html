@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#070a11">
+<meta name="description" content="QUENCH — le labyrinthe du jour. Un plateau, une tentative, pour tout le monde.">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-180.png">
+<title data-i18n-title="daily.title">QUENCH — le défi du jour</title>
+  <script type="module" crossorigin src="./assets/daily-CaGGVD8V.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/daily-DyWzyJJh.css">
+</head>
+<body>
+<canvas id="glass"></canvas>
+<canvas id="gl"></canvas>
+
+<div id="hud" hidden>
+ <div id="top">
+  <div id="sizeWrap">
+   <div id="sizeBar"><i id="sizeI"></i></div>
+   <div id="valves"></div>
+  </div>
+  <div id="right">
+   <div id="chrono">0.0</div>
+   <div id="beatBar"><i id="beatI"></i></div>
+  </div>
+ </div>
+ <div id="gameButtons">
+  <button id="retry" class="icon" aria-label="Recommencer" data-i18n-aria="hud.retry" hidden></button>
+ </div>
+</div>
+
+<section class="screen on" id="screen-home">
+ <div class="home-card">
+  <h1>QUENCH</h1>
+  <p class="sub" id="issue"></p>
+  <p class="lede" data-i18n="daily.lede">Le même labyrinthe pour tout le monde, aujourd’hui.
+   Une seule tentative. Ouvre les vannes vertes, puis rejoins la bonde.</p>
+  <button class="go" id="btnStart" data-i18n="daily.play">Jouer</button>
+  <p class="sub" id="state"></p>
+ </div>
+</section>
+
+<div class="ov" id="ovDone"><div class="card">
+ <div class="score" id="doneTime"></div>
+ <div class="squares" id="doneSquares"></div>
+ <p id="doneNote" class="sub"></p>
+ <button class="go" id="btnShare" data-i18n="daily.share">Partager</button>
+ <p class="sub" id="shared"></p>
+ <div class="stores">
+  <span data-i18n="daily.stores">Toute la campagne et le mode fuite sont dans l’application.</span>
+  <a id="ios" href="#" rel="noopener" data-i18n-keep>App&nbsp;Store</a>
+  <a id="android" href="#" rel="noopener" data-i18n-keep>Google&nbsp;Play</a>
+  <!-- Exigé par les deux magasins sur la page web comme dans l'application. La
+       page est produite au build par `plugins/docs.ts` ; sa langue est choisie
+       dans `src/daily/main.ts`. -->
+  <a id="dailyPrivacy" href="./docs/confidentialite.html" rel="noopener"
+     data-i18n="settings.privacy">Politique de confidentialité</a>
+ </div>
+</div></div>
+
+</body>
+</html>
