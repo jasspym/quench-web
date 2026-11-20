@@ -9,7 +9,7 @@ confidentialité** du jeu dans ses deux langues.
 - `docs/privacy.html` — la même, en anglais. C'est l'adresse que réclament l'App Store et le
   Play Store.
 
-Contact : contact@jasspym.com
+Contact : contact@jasspymstudio.com
 
 ---
 
